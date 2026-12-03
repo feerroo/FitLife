@@ -4,28 +4,28 @@ def fit_life_info():
     user_name = input('Здравствуйтe! Укажите Ваше имя: ')
     user_name = user_name.strip().title()
     # Рассматриваю случаи, когда пользователь ввел некорректные данные
-    # например вместо числа ввел строку. Теперь вместо ошибки программа 
+    # например вместо числа ввел строку. Теперь вместо ошибки программа
     # подсказывает как правильно записать и с помощью break возвращает к
-    # исходному значению переменной 
+    # исходному значению переменной
     while True:
         try:
-            user_age = int(input('Укажите свой возраст: ')) 
+            user_age = int(input('Укажите свой возраст: '))
             break
-        except ValueError: 
+        except ValueError:
             print('Пожалуйста, запишите свой возраст числом, например, 18')
     while True:
-        try: 
+        try:
             user_kg = float(input('Укажите свой вес (в кг): '))
-            break 
-        except ValueError: 
+            break
+        except ValueError:
             print('Пожалуйста, укажите свой вес корректно, например, 70')
-
-    while True:    
-        try:    
-            user_height = float(input('Укажите свой рост '
-             'в метрах (например, 1.75): ')) 
-            break 
-        except ValueError: 
+    while True:
+        try:
+            user_height = float(
+                input('Укажите свой рост ''в метрах (например, 1.75): ')
+            )
+            break
+        except ValueError:
             print('Пожалуйста, запишите свой рост через точку, например, 1.80')
 
     print('Прекрасно!')    # добавил для разнообразия:)
