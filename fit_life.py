@@ -9,7 +9,7 @@ def fit_life_info():
         input('Укажите свой рост (в метрах, например, 1.75): '))
     print('Прекрасно!')    # добавил для разнообразия:)
     FORMULA = 30  # константа для вычисления рекомендации воды
-    bmi = user_kg/ (user_height ** 2)   # расчёт ИМТ
+    bmi = user_kg / (user_height ** 2)   # расчёт ИМТ
     bmi_round = round(bmi, 1)    # округление ИМТ
     water_ml = user_kg * FORMULA    # формула по рекомендации воды
     water_l = water_ml / 1000
