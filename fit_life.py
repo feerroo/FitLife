@@ -41,7 +41,7 @@ def fit_life_info():
     bmi = user_kg / (user_height ** 2)   # расчёт ИМТ
     bmi_round = round(bmi, 1)    # округление ИМТ
     water_ml = user_kg * WATER_NORM   # формула по рекомендации воды
-    water_l = water_ml / 1000    # переводим в миллилитры
+    water_l = water_ml / 1000    # переводим в литры
 
     # Окончательный вывод
     print(f'Отчет для пользователя: {user_name} ({user_age}г.) ')
